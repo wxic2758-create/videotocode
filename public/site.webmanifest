@@ -1,0 +1,16 @@
+{
+  "name": "Videotocode",
+  "short_name": "Videotocode",
+  "description": "Rebuild visible interface states from a short screen recording. Check frames, edit the preview and export offline-ready source code in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e4ef86",
+  "theme_color": "#e4ef86",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

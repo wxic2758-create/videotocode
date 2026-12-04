@@ -1,0 +1,42 @@
+{
+  "title": "Videotocode Terms of Use",
+  "description": "Check recording permissions and what the editable prototype does and does not reproduce.",
+  "h1": "Videotocode Terms of Use",
+  "heroText": "These terms cover the recordings you use and the prototypes you export.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "input",
+      "title": "Use authorized footage",
+      "body": "Use a short UI recording only if you have permission to use its contents and reproduce the interface it shows. Check the [screen recording tool](/) for supported formats."
+    },
+    {
+      "id": "output",
+      "title": "Review your export",
+      "body": "The export recreates visible interface states and the transitions you confirm. It does not recover original source code or hidden app behavior; review the result before sharing it or relying on it."
+    },
+    {
+      "id": "paid",
+      "title": "Paid subscriptions",
+      "body": "See [plan pricing](/pricing/) for charges and allowances and the [refund policy](/refund/) for help with a payment."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

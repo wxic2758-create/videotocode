@@ -1,0 +1,54 @@
+{
+  "title": "Videotocode methodology: About the Rebuild",
+  "description": "See what Videotocode reads from a recording, what you review before export, and who runs the site.",
+  "h1": "About Videotocode",
+  "heroText": "Videotocode is for independent front-end developers who need a working draft of an interface they have permission to rebuild.",
+  "ctas": [
+    {
+      "label": "Rebuild a recording",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How a draft takes shape",
+      "body": "Browser processing reads visible text and layout from the frames you choose. If your browser can't play the clip, it can't read those frames.",
+      "items": [
+        {
+          "title": "Decisions you make",
+          "body": "You review the proposed screens and link the actions between them. The result is a local prototype you can open and edit after download."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What stays out",
+      "body": "The draft does not implement the original app's accounts, database, or business rules."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs the site",
+      "body": "Videotocode is an independent site run by its owner. To report a recognition or layout issue, use the [contact form](/contact/) and describe the screen and what you expected, without attaching private footage."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Videotocode",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

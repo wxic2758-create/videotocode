@@ -1,0 +1,58 @@
+{
+  "title": "Videotocode Support and Contact",
+  "description": "Report a prototype issue or send a billing or privacy request to Videotocode.",
+  "h1": "Contact Videotocode",
+  "heroText": "Use the form on this page to reach the site owner. Leave an email address where you can receive a reply.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "prototype-help",
+      "title": "Prototype problems",
+      "body": "Tell us what you expected and what happened instead. For a text recognition or isolated preview issue, include the clip format, timestamp and affected screen.",
+      "items": [
+        {
+          "title": "Feature requests",
+          "body": "Describe what you wanted to recreate and where you got stuck."
+        }
+      ]
+    },
+    {
+      "id": "requests",
+      "title": "Billing and privacy",
+      "body": "Choose the details that match your request.",
+      "items": [
+        {
+          "title": "Billing",
+          "body": "Include the email used at checkout and the receipt number. See the [refund policy](/refund/) for charge disputes and refund requests."
+        },
+        {
+          "title": "Privacy",
+          "body": "Tell us which information you want to access, correct or delete. See the [privacy policy](/privacy/) before sharing any details."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What we cannot fix",
+      "body": "We cannot repair the app shown in a recording or recover its source files."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

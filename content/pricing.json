@@ -1,0 +1,166 @@
+{
+  "title": "Videotocode Pricing",
+  "description": "Compare Free, Solo and Studio plans for turning short UI recordings into editable prototypes.",
+  "h1": "Videotocode Pricing",
+  "heroText": "Start with Free for a first prototype. Choose Solo for recurring work or Studio for projects with more screens to recreate.",
+  "ctas": [
+    {
+      "label": "Make a prototype",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Choose Solo monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "solo"
+    },
+    {
+      "label": "Choose Solo yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "solo_yearly"
+    },
+    {
+      "label": "Choose Studio monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio"
+    },
+    {
+      "label": "Choose Studio yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio_yearly"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Save 17% on either paid plan with yearly billing.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Export editable HTML, CSS and JavaScript."
+        },
+        {
+          "title": "Solo",
+          "body": "Recommended. $15 a month."
+        },
+        {
+          "title": "Solo",
+          "body": "$12.50 a month equivalent; billed $150 yearly."
+        },
+        {
+          "title": "Studio",
+          "body": "$30 a month."
+        },
+        {
+          "title": "Studio",
+          "body": "$25 a month equivalent; billed $300 yearly."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare allowances",
+      "body": "Paid allowances are the same for monthly and yearly billing.",
+      "table": {
+        "caption": "Paid plan allowances",
+        "columns": [
+          "Allowance",
+          "Solo",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Usage per month",
+              "30",
+              "120"
+            ],
+            "recordKey": "usage-per-month",
+            "observedAt": "2026-12-04T18:43:30.656Z"
+          },
+          {
+            "cells": [
+              "Clips per batch",
+              "5",
+              "15"
+            ],
+            "recordKey": "clips-per-batch",
+            "observedAt": "2026-12-04T18:43:30.656Z"
+          },
+          {
+            "cells": [
+              "Saved components",
+              "20",
+              "100"
+            ],
+            "recordKey": "saved-components",
+            "observedAt": "2026-12-04T18:43:30.656Z"
+          },
+          {
+            "cells": [
+              "Saved projects",
+              "5",
+              "25"
+            ],
+            "recordKey": "saved-projects",
+            "observedAt": "2026-12-04T18:43:30.656Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-04T18:43:30.656Z"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "When am I charged for a yearly plan?",
+      "answer": "The full yearly amount is due at checkout, not split into monthly payments."
+    },
+    {
+      "question": "How do I stop the next charge?",
+      "answer": "Cancel your subscription before the next renewal date."
+    },
+    {
+      "question": "How do I request a refund?",
+      "answer": "See the [refund policy](/refund/) for what to include so the charge can be identified."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "When am I charged for a yearly plan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The full yearly amount is due at checkout, not split into monthly payments."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I stop the next charge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cancel your subscription before the next renewal date."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I request a refund?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "See the refund policy for what to include so the charge can be identified."
+        }
+      }
+    ]
+  }
+}

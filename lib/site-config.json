@@ -1,0 +1,829 @@
+{
+  "title": "Videotocode | Screen Recording to Editable UI Code",
+  "description": "Rebuild visible interface states from a short screen recording. Check frames, edit the preview and export offline-ready source code in your browser.",
+  "brandName": "Videotocode",
+  "domain": "videotocode.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Videotocode: Free Screen Recording to UI Prototype",
+    "description": "Turn an authorized screen recording into an editable UI prototype with Videotocode. Rebuild one clip for free and export HTML, CSS, and JavaScript.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Rebuild a UI",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "fca17120a0bf4f0b66e581fc0e710c66ba5502748eddc291c1ccd7c3a31a8139",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:7e4e2c682cdd83773dce24dbb1c0d0d3f59d67b3bcca4426d64c3382fee4a0b5",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Videotocode methodology: About the Rebuild",
+    "description": "See what Videotocode reads from a recording, what you review before export, and who runs the site.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e28c2ffd08783b3e48879dc29127645663a2d64c228bdf5d918612afd1915884",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:bc190ec97d3ff9d37adcfccbed569af8f292776654193b27fae74d192b62d474",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Videotocode Support and Contact",
+    "description": "Report a prototype issue or send a billing or privacy request to Videotocode.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "85cd46083e0d87543412284e1c739d02506e3c245b0e1497a60a7ddda13a38e0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:1e151cb7dccc82db3988e402fa3f422b743e70bd696f1f0918a4e27820df03f4",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Videotocode Privacy Policy",
+    "description": "Read how Videotocode uses recordings and contact details and how to make a privacy request.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "902ea6d44e5e17a5db657105a4ba03f0532d07853b86ba84726bd76953cce920",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d33625d8357f63a66e3a5f791078d75cf921027eaa9caddcb2e5c3851a448782",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Videotocode Terms of Use",
+    "description": "Check recording permissions and what the editable prototype does and does not reproduce.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1e1d2a7d7a9e41b9737e037cacbf98640c7c5a2a1a854421732ff1a6b57050a0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:516fe809564ccb8e9226741ff19eea9c59e72390d69b8c49f1fead6e8da7622d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Videotocode Pricing",
+    "description": "Compare Free, Solo and Studio plans for turning short UI recordings into editable prototypes.",
+    "index": false,
+    "canonical": "/pricing/",
+    "navLabel": "Videotocode Pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "caef4343c2cc31e344493e3055e0d6ec0142102641800d28ac148afea3cdac3b",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:476c7e5ec054f75227a3d91c99d4644ca0bdd2cf91943f83ffb403abc917cf5b",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Videotocode Refund Policy",
+    "description": "Find out how to ask about a charge or request a refund, and how that differs from cancelling renewal.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Videotocode Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "0c3903b76e1908a0f375d3f7a8f378e32cd30cb4fd4f5d93c760862368967242",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c318d97135ee326d8874d805288a3bfe8262a91a86dd710716276eddcd486158",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  }
+],
+  "nav": [
+  {
+    "label": "Rebuild a UI",
+    "href": "/"
+  },
+  {
+    "label": "Videotocode Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#e4ef86",
+  "surface": "#ffffff",
+  "text": "#20281b",
+  "accent": "#344a21",
+  "font": "Arial, sans-serif"
+},
+  "visual": {
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1248,
+  "colors": {
+    "background": "#e4ef86",
+    "surface": "#ffffff",
+    "text": "#20281b",
+    "accent": "#344a21",
+    "secondary": "#eef1e9",
+    "gradient": {
+      "angle": 195,
+      "from": "#cfdb7a",
+      "to": "#afbe68"
+    },
+    "font": "Arial, sans-serif",
+    "headingFont": "Changa, Arial, sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.2
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your recording becomes an editable interface",
+    "lede": "Select frames from a recording, confirm the states and take the working prototype offline."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "选片退场，原位对照已确认帧",
+            "source": "tool",
+            "capability": "rebuild"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "example",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "example",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "timeline",
+        "source": "workflow"
+      },
+      {
+        "type": "prose",
+        "source": "limitations"
+      },
+      {
+        "type": "actions",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "ownership"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "working contact form data-shipsite-contact with live send st"
+        },
+        {
+          "type": "prose",
+          "source": "prototype-help"
+        },
+        {
+          "type": "cards",
+          "source": "requests"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "recordings"
+        },
+        {
+          "type": "prose",
+          "source": "messages"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "input"
+        },
+        {
+          "type": "prose",
+          "source": "output"
+        },
+        {
+          "type": "prose",
+          "source": "paid"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "request"
+        },
+        {
+          "type": "prose",
+          "source": "review"
+        },
+        {
+          "type": "prose",
+          "source": "renewal"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "选片退场，原位对照已确认帧",
+              "source": "tool",
+              "capability": "rebuild"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "example",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "source": "example",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "source": "workflow"
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "actions",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "rebuild",
+    "title": "Rebuild a recording",
+    "jtbd": "Turn an authorized short UI screen recording into an editable, offline-runnable HTML/CSS/JS prototype by extracting visible text and layout from selected frames and letting the user confirm states and link transitions.",
+    "inputs": [
+      {
+        "id": "recording",
+        "kind": "file",
+        "label": "Choose a recording",
+        "required": true,
+        "typical": {
+          "kind": "video",
+          "profile": "An authorized 5–30 second, 720p recording of a clear UI with a visible state change."
+        }
+      }
+    ],
+    "output": {
+      "label": "Editable prototype",
+      "description": "Time-stamped frames and an editable isolated preview; export a local bundle containing index.html, styles.css, script.js and instructions. Load the same-origin OCR worker on demand, show its actual do"
+    },
+    "acceptance": [
+      {
+        "id": "export-selected-frame",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "click",
+            "target": "Confirm frames"
+          },
+          {
+            "do": "assert-count",
+            "target": "[data-editable-state]",
+            "min": 1
+          },
+          {
+            "do": "download",
+            "target": "Export prototype",
+            "minBytes": 200,
+            "type": "zip"
+          }
+        ],
+        "files": {
+          "recording": {
+            "name": "shipsite-test-video.mp4",
+            "mimeType": "video/mp4",
+            "base64": "AAAAGGZ0eXBpc29t"
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Your recording, frames, recognized text and prototype stay in your browser. Initial processing assets may need an internet connection."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn an authorized short UI screen recording into an editable, offline-runnable HTML/CSS/JS prototype by extracting visible text and layout from selected frames and letting the user confirm states and link transitions."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "7d6c69f323d055039a93861411ad3dfac5b5450fc6427414860748d3b10c06c7",
+  "assetPlan": [
+  {
+    "path": "/images/clip-review.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A video editor reviewing footage at a workstation.",
+    "source": "https://images.pexels.com/photos/32479534/pexels-photo-32479534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/video-editor-working-on-desktop-computer-in-office-32479534/",
+    "license": "pexels-license",
+    "attribution": "André Eusébio via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/pick.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Hands operating a video editing workstation.",
+    "source": "https://images.pexels.com/photos/7485211/pexels-photo-7485211.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/crop-man-using-laptop-while-making-music-7485211/",
+    "license": "pexels-license",
+    "attribution": "Erik Mclean via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "workflow",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/inspect.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A person inspecting a phone screen.",
+    "source": "https://images.pexels.com/photos/32852538/pexels-photo-32852538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/dental-x-ray-displayed-on-smartphone-in-hand-32852538/",
+    "license": "pexels-license",
+    "attribution": "Laura Beauty Designer | Brasil via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "limitations",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/handoff.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A designer showing work to another person.",
+    "source": "https://images.pexels.com/photos/10619968/pexels-photo-10619968.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/a-person-pointing-on-a-screen-with-a-building-10619968/",
+    "license": "pexels-license",
+    "attribution": "Kate Trysh via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "example",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/usage-per-month.svg",
+    "subject": "Usage per month",
+    "purpose": "",
+    "alt": "Usage per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "usage-per-month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/clips-per-batch.svg",
+    "subject": "Clips per batch",
+    "purpose": "",
+    "alt": "Clips per batch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "clips-per-batch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-components.svg",
+    "subject": "Saved components",
+    "purpose": "",
+    "alt": "Saved components",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "saved-components",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-projects.svg",
+    "subject": "Saved projects",
+    "purpose": "",
+    "alt": "Saved projects",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "saved-projects",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#E4EF86;--surface:#FFFFFF;--text:#20281B;--accent:#344A21;--secondary:#EEF1E9;--edge:#687460;--g:clamp(16px,4vw,64px)}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--background);font:17px/1.55 Arial,sans-serif}.container{width:min(1248px,calc(100% - 2 * var(--g)));margin-inline:auto}h1,h2,h3,.lead{text-wrap:balance}h1,h2,h3{font-family:Changa,Arial,sans-serif;line-height:1.08}h1{font-size:clamp(38px,5vw,72px);letter-spacing:-.035em}h2{font-size:32px}h3{font-size:22px}p,li,figcaption{text-wrap:pretty;max-width:72ch}a{color:inherit;text-underline-offset:.2em}.tool{background:var(--surface);padding:clamp(16px,3vw,40px);border-radius:12px}.drop{border:2px dashed var(--edge);padding:24px}.drop.drag-over{border-style:solid;background:#e3eccf}button,.button{min-height:48px;border-radius:6px;padding:8px 20px;background:var(--accent);color:white;border:2px solid var(--accent);font:inherit;cursor:pointer}button:hover,.button:hover{background:#283b19}button:active,.button:active{background:#19290e}button:disabled,[aria-disabled=true]{background:#d5dfc9;color:#394234;border-color:#738269}.secondary{color:var(--text);background:white}.secondary:hover{background:#dee6d8;color:var(--text)}:focus-visible{outline:3px solid #283b19;outline-offset:3px}input,select,textarea{font:inherit;min-height:44px;border:2px solid var(--edge);accent-color:var(--accent)}[data-state=success] .preview{animation:arrive .16s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "rebuild"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Changa:wght@400;700&display=swap"],
+  "ogImage": "/images/clip-review.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Rebuild a UI",
+        "href": "/"
+      },
+      {
+        "label": "Videotocode Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      }
+    ]
+  },
+  {
+    "title": "Support and policies",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Refund policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Use footage you have permission to rebuild."
+}

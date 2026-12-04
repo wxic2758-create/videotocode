@@ -1,0 +1,42 @@
+{
+  "title": "Videotocode Privacy Policy",
+  "description": "Read how Videotocode uses recordings and contact details and how to make a privacy request.",
+  "h1": "Videotocode Privacy Policy",
+  "heroText": "Videotocode is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "recordings",
+      "title": "Recording contents",
+      "body": "Visible text and layout in selected frames are used to build your UI prototype. Crop or redact passwords, customer details and private notifications before using a recording."
+    },
+    {
+      "id": "messages",
+      "title": "Contact details",
+      "body": "The site keeps your form message and reply address so the owner can respond. Use a receipt number rather than a full card number for billing questions."
+    },
+    {
+      "id": "requests",
+      "title": "Your privacy choices",
+      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. For permission to use someone else's recording, see the [terms of use](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

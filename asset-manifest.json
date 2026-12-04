@@ -1,0 +1,14 @@
+{
+  "available": [
+    "/images/clip-review.png",
+    "/images/handoff.png",
+    "/images/inspect.png",
+    "/images/pick.png",
+    "/images/vision-manifest.json",
+    "/images/entities/usage-per-month.svg",
+    "/images/entities/clips-per-batch.svg",
+    "/images/entities/saved-components.svg",
+    "/images/entities/saved-projects.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T21:58:36.151Z",
+  "assets": {
+    "/images/clip-review.png": {
+      "path": "/images/clip-review.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person wearing glasses reviews video footage and an editing timeline on a desktop monitor at a workstation.",
+      "subjectTags": [
+        "video-editor",
+        "workstation",
+        "monitor",
+        "editing-software",
+        "timeline"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T21:58:36.151Z",
+      "sourceEtag": "f21b2c637aab3ce0ac65a98fecf91bd3"
+    },
+    "/images/handoff.png": {
+      "path": "/images/handoff.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person points at images and interface elements on a large angled interactive display.",
+      "subjectTags": [
+        "hand",
+        "interactive-display",
+        "touchscreen",
+        "interface",
+        "pointing"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T21:58:36.151Z",
+      "sourceEtag": "8b32deadc5929a7f0716759c29476903"
+    },
+    "/images/inspect.png": {
+      "path": "/images/inspect.png",
+      "width": 1544,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person holds a smartphone displaying a panoramic dental X-ray image of teeth.",
+      "subjectTags": [
+        "smartphone",
+        "hand",
+        "dental-x-ray",
+        "teeth",
+        "screen"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T21:58:36.151Z",
+      "sourceEtag": "c43c1cce4f2601db97f0bba6e8c09cfa"
+    },
+    "/images/pick.png": {
+      "path": "/images/pick.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A hand operates a laptop displaying video editing software with a timeline and preview window.",
+      "subjectTags": [
+        "hand",
+        "laptop",
+        "video-editing",
+        "timeline",
+        "workstation"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 76,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T21:58:36.151Z",
+      "sourceEtag": "da949e9b7ea598bb974b3cb069b515cd"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-04T21:58:36.151Z"
+  }
+}

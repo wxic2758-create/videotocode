@@ -1,0 +1,92 @@
+{
+  "title": "Videotocode: Free Screen Recording to UI Prototype",
+  "description": "Turn an authorized screen recording into an editable UI prototype with Videotocode. Rebuild one clip for free and export HTML, CSS, and JavaScript.",
+  "h1": "Videotocode: Video to UI Prototype",
+  "heroText": "Videotocode turns a short screen recording into editable HTML, CSS, and JavaScript. Start from the screens you have instead of rebuilding each one from scratch.",
+  "ctas": [
+    {
+      "label": "Rebuild my recording",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "See the rebuild method",
+      "href": "/about/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Rebuild a recording",
+      "body": "Rebuild one clip at a time for free, without an account. Your clip stays in your browser. See [how your material is handled](/privacy/)."
+    },
+    {
+      "id": "example",
+      "title": "A filter panel example",
+      "body": "Imagine a recording that starts with a list of orders and opens a filter panel for pending orders. The panel is worth treating as a separate screen because it shows choices that the list alone does not explain.",
+      "steps": [
+        {
+          "title": "Panel open",
+          "body": "Keep the heading and the status choices visible. A moment halfway through the opening animation may show the panel but cut off its options."
+        },
+        {
+          "title": "Filter applied",
+          "body": "Use the view where the Pending label and the updated list are both visible. In the prototype, Apply should lead to that view rather than back to the unfiltered list."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "From clip to handoff",
+      "body": "Start with footage you have permission to use. If it contains customer data, record the same task with dummy entries. Check the [rules for using recordings](/terms/) before working with someone else's material.",
+      "steps": [
+        {
+          "title": "Pick settled moments",
+          "body": "Use selected frames that show a meaningful change, and skip moments where only the pointer moves. [MDN's guide to browser frame timing](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback) explains how browsers identify displayed frames by their position in the clip (December 4, 2026)."
+        },
+        {
+          "title": "Review the draft",
+          "body": "Compare labels against the footage, especially short words on buttons. Use layout editing to put labels beside the fields they describe, then confirm which actions should connect the interface states in the isolated preview."
+        },
+        {
+          "title": "Test the handoff",
+          "body": "After offline export, open the result locally and follow the intended path from the first screen. Check that each destination makes sense to someone who hasn't watched the recording."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What footage leaves out",
+      "body": "A recording shows what happened on one pass through the interface. It does not contain the original source code or the rules that made the original app behave that way.",
+      "items": [
+        {
+          "title": "Missing branches",
+          "body": "A successful form submission does not show what happens when a field is empty. Record the error state separately if it matters to the demo."
+        },
+        {
+          "title": "Unreadable labels",
+          "body": "Compression can hide letters in small text. Try another moment in the clip; [MDN's guide to seeking in a video](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/seeked_event) explains how browsers find a new playback position (December 4, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Ready to rebuild?",
+      "body": "[Rebuild my recording](/#tool)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Videotocode",
+    "url": "https://site.example/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

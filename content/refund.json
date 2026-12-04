@@ -1,0 +1,30 @@
+{
+  "title": "Videotocode Refund Policy",
+  "description": "Find out how to ask about a charge or request a refund, and how that differs from cancelling renewal.",
+  "h1": "Videotocode Refund Policy",
+  "heroText": "A refund request concerns a charge already made. To avoid another charge, cancel the subscription before it renews.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "Use the [contact form](/contact/) if you see a duplicate or unexpected payment. Include your checkout email, receipt number, charge date and reason for the request."
+    },
+    {
+      "id": "review",
+      "title": "How requests are handled",
+      "body": "The owner uses those details to identify the payment and review your request. This policy does not limit any refund rights you have under applicable law."
+    },
+    {
+      "id": "renewal",
+      "title": "Check your billing period",
+      "body": "Check your receipt for the plan and billing period charged. See [plan pricing](/pricing/) to compare monthly and yearly billing."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Videotocode Refund Policy",
+    "url": "https://site.example/refund/"
+  }
+}
