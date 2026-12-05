@@ -1,5 +1,5 @@
 import './workspace.css';
-import Home from './Home';
+import RecordingWorkspace from "./RecordingWorkspace";
 import About from './About';
 import Privacy from './Privacy';
 import Terms from './Terms';
@@ -38,4 +38,6 @@ export type NativeRouteProps = {
   config: SiteConfig;
 };
 
-export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {"/":Home,"/about/":About,"/privacy/":Privacy,"/terms/":Terms,"/refund/":Refund,"/contact/":Contact,"/pricing/":Pricing};
+export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
+  "/": RecordingWorkspace,
+  "/about/":About,"/privacy/":Privacy,"/terms/":Terms,"/refund/":Refund,"/contact/":Contact,"/pricing/":Pricing};
