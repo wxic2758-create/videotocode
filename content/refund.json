@@ -1,30 +1,25 @@
 {
-  "title": "Videotocode Refund Policy",
-  "description": "Find out how to ask about a charge or request a refund, and how that differs from cancelling renewal.",
-  "h1": "Videotocode Refund Policy",
-  "heroText": "A refund request concerns a charge already made. To avoid another charge, cancel the subscription before it renews.",
+  "title": "Refund Policy — Videotocode",
+  "description": "Refund Policy for Videotocode: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for Videotocode. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "request",
-      "title": "Request a refund",
-      "body": "Use the [contact form](/contact/) if you see a duplicate or unexpected payment. Include your checkout email, receipt number, charge date and reason for the request."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "review",
-      "title": "How requests are handled",
-      "body": "The owner uses those details to identify the payment and review your request. This policy does not limit any refund rights you have under applicable law."
-    },
-    {
-      "id": "renewal",
-      "title": "Check your billing period",
-      "body": "Check your receipt for the plan and billing period charged. See [plan pricing](/pricing/) to compare monthly and yearly billing."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Videotocode Refund Policy",
-    "url": "https://site.example/refund/"
+    "name": "Refund Policy",
+    "dateModified": "2026-12-04"
   }
 }

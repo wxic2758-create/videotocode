@@ -1,0 +1,5 @@
+import type {PageContent,PageSection} from '../../lib/content';
+export function Text({s}:{s:string}){return <>{s.split(/(\[[^\]]+\]\([^)]+\))/g).map((v,i)=>{const m=/^\[([^\]]+)\]\(([^)]+)\)$/.exec(v);return m?<a key={i} href={m[2]}>{m[1]}</a>:v})}</>}
+export function Intro({c}:{c:PageContent}){return <header><h1>{c.h1}</h1><p><Text s={c.heroText}/></p></header>}
+export function Section({s}:{s:PageSection}){return <section id={s.id}><h2>{s.title}</h2><p><Text s={s.body||''}/></p>{[...(s.items||[]),...(s.steps||[])].map((x,i)=><div key={i}><h3>{x.title}</h3><p><Text s={x.body||''}/></p></div>)}{s.table&&<table><caption>{s.table.caption}</caption><thead><tr>{s.table.columns.map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{s.table.rows.map((r,i)=><tr key={i}>{r.cells.map((x,j)=><td key={j}>{x}</td>)}</tr>)}</tbody></table>}</section>}
+export function End({c}:{c:PageContent}){return <>{c.faq?.map(x=><details key={x.question}><summary>{x.question}</summary><p><Text s={x.answer}/></p></details>)}{c.ctas.map(x=><p key={x.label}><a href={x.href}>{x.label}</a></p>)}</>}
